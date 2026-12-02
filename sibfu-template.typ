@@ -74,12 +74,10 @@
   supervisor,
   city,
   year,
-  font-size,
 ) = page(
   numbering: none,
   margin: (left: 3cm, right: 1.5cm, top: 2cm, bottom: 2cm),
 )[
-  #set text(size: font-size)
   #set par(justify: false, first-line-indent: 0pt, leading: 0.65em, spacing: 0.65em)
 
   #align(center)[
@@ -107,8 +105,7 @@
 // ---------- Содержание ----------
 // Своё, а не стандартный outline(): точки-заполнители до номера страницы, номер прижат
 // к правому краю, подразделы сдвинуты на 0,65 см, интервал одинарный, как в образце.
-#let toc(depth: 2, font-size: 14pt) = context {
-  set text(size: font-size)
+#let toc(depth: 2) = context {
   set par(first-line-indent: 0pt, justify: false, leading: 0.5em, spacing: 0.5em)
   let entries = query(heading.where(outlined: true)).filter(hd => hd.level <= depth)
 
@@ -156,7 +153,7 @@
   // 1. Титульный лист (без номера страницы, но считается первой)
   title-page(
     doc-kind, title, topic-prefix, institute, department, direction, program,
-    authors, supervisor-title, supervisor, city, year, font-size,
+    authors, supervisor-title, supervisor, city, year,
   )
 
   // 2. Поля: слева 3 см, справа 1 см, сверху и снизу 2 см.
@@ -195,7 +192,7 @@
     block(width: 100%, above: 2.3em, below: 2.3em, sticky: true)[
       #set par(first-line-indent: (amount: indent, all: true), justify: false, leading: 0.6em)
       #set align(center)
-      #set text(size: font-size, weight: "bold")
+      #set text(weight: "bold")
       #number#heading-text
     ]
   }
@@ -223,7 +220,7 @@
   // 7. Содержание
   if show-outline {
     heading(numbering: none, outlined: false)[Содержание]
-    toc(depth: outline-depth, font-size: font-size)
+    toc(depth: outline-depth)
   }
 
   // 8. Сам текст работы
