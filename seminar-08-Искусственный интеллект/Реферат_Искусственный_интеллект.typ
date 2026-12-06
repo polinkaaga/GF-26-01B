@@ -451,3 +451,37 @@ OCR (Optical Character Recognition) — оптическое распознав�
 В гуманитарных исследованиях методы ИИ помогают оцифровывать источники, распознавать текст и речь, группировать документы, выявлять темы и извлекать именованные сущности. Вместе с тем неполнота цифровых коллекций, предвзятость данных, потеря контекста и ошибки генерации требуют критического отношения к результатам. Вычислительная модель не заменяет историческую критику, филологический анализ и профессиональную интерпретацию.
 
 Таким образом, искусственный интеллект следует рассматривать как инструмент расширения человеческих возможностей. Его ответственное применение предполагает техническую грамотность, прозрачность методики, проверку фактов, уважение к правам авторов и участников исследований, а также сохранение человеческого контроля над выводами и решениями.
+
+#heading(numbering: none, outlined: true)[Список использованных источников]
+
+#par(first-line-indent: 0pt)[#text("1. Searle J. R. Minds, Brains, and Programs // Behavioral and Brain Sciences. 1980. Vol. 3, no. 3. P. 417–457.")]
+
+#par(first-line-indent: 0pt)[#text("2. Turing A. M. Computing Machinery and Intelligence // Mind. 1950. Vol. 59, no. 236. P. 433–460.")]
+
+#par(first-line-indent: 0pt)[#text("3. Russell S., Norvig P. Artificial Intelligence: A Modern Approach. 4th ed. — Hoboken : Pearson, 2021.")]
+
+#par(first-line-indent: 0pt)[#text("4. Mitchell T. M. Machine Learning. — New York : McGraw-Hill, 1997.")]
+
+#par(first-line-indent: 0pt)[#text("5. Bishop C. M. Pattern Recognition and Machine Learning. — New York : Springer, 2006.")]
+
+#par(first-line-indent: 0pt)[#text("6. Murphy K. P. Probabilistic Machine Learning: An Introduction. — Cambridge : MIT Press, 2022.")]
+
+#par(first-line-indent: 0pt)[#text("7. Goodfellow I., Bengio Y., Courville A. Deep Learning. — Cambridge : MIT Press, 2016.")]
+
+#par(first-line-indent: 0pt)[#text("8. Rumelhart D. E., Hinton G. E., Williams R. J. Learning representations by back-propagating errors // Nature. 1986. Vol. 323. P. 533–536.")]
+
+#par(first-line-indent: 0pt)[#text("9. LeCun Y., Bengio Y., Hinton G. Deep learning // Nature. 2015. Vol. 521. P. 436–444.")]
+
+#par(first-line-indent: 0pt)[#text("10. Vaswani A. et al. Attention Is All You Need // Advances in Neural Information Processing Systems. 2017. Vol. 30.")]
+
+#par(first-line-indent: 0pt)[#text("11. Blei D. M., Ng A. Y., Jordan M. I. Latent Dirichlet Allocation // Journal of Machine Learning Research. 2003. Vol. 3. P. 993–1022.")]
+
+#par(first-line-indent: 0pt)[#text("12. Jurafsky D., Martin J. H. Speech and Language Processing. 3rd ed. — Online manuscript.")]
+
+#par(first-line-indent: 0pt)[#text("13. Goodfellow I. et al. Generative Adversarial Nets // Advances in Neural Information Processing Systems. 2014. Vol. 27.")]
+
+#par(first-line-indent: 0pt)[#text("14. Kingma D. P., Welling M. Auto-Encoding Variational Bayes. 2013. arXiv:1312.6114.")]
+
+#par(first-line-indent: 0pt)[#text("15. Ho J., Jain A., Abbeel P. Denoising Diffusion Probabilistic Models // Advances in Neural Information Processing Systems. 2020. Vol. 33.")]
+
+#par(first-line-indent: 0pt)[#text("16. UNESCO. Recommendation on the Ethics of Artificial Intelligence. — Paris : UNESCO, 2021.")]
