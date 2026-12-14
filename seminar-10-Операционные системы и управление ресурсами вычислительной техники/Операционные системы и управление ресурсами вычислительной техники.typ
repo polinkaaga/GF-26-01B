@@ -2,10 +2,10 @@
 
 #show: university-doc.with(
   title: "Операционные системы и управление ресурсами вычислительной техники",
-  topic-prefix: "",
-  authors: ("Мещерякова, Кабанова, Брикотнина, Михалева"),
-  supervisor-title: "",
-  supervisor: "",
+  topic-prefix: "Реферат",
+  authors: ("Мещерякова М.Т., Кабанова А.Г., Брикотнина Е.А., Михалева Р.Д."),
+  supervisor-title: "Преподаватель",
+  supervisor: "Нигматуллин И.Р.",
   font-size: 14pt,
 )
 
