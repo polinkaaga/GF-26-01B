@@ -3,7 +3,7 @@
 #show: university-doc.with(
   title: "Операционные системы и управление ресурсами вычислительной техники",
   topic-prefix: "",
-  authors: (),
+  authors: ("Мещерякова, Кабанова, Брикотнина, Михалева"),
   supervisor-title: "",
   supervisor: "",
   font-size: 14pt,
