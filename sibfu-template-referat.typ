@@ -184,41 +184,37 @@ set list(
 
 v(1.5em)
 grid(
-  columns: (1fr, 1fr),
+  columns: (1fr, 2fr, 1fr),
   gutter: 10pt,
-
   [
     Преподаватель
-
+  ],
+  [],
+  [
+    #align(right)[#teacher]
+  ],
+  [
     #v(1.5em)
     Студенты
   ],
-
   [
-    #align(right)[
-      #teacher
-
-      #v(1.5em)
-      #for (i, student) in students.enumerate() [
-        #grid(
-        columns: (1fr, 1fr),
-        gutter: 10pt,
-
-        [
-          #group, #studentsbooks.at(i)
-        ],
-
-        [
-          #align(right)[#student]
-        ],
-      )
-
+    #v(1.5em)
+    #for (i, student) in students.enumerate() [
+      #group #studentsbooks.at(i)
       #if i < students.len() - 1 [
         #v(0.5em)
-        ]
       ]
     ]
   ],
+  [
+    #v(1.5em)
+    #for (i, student) in students.enumerate() [
+      #align(right)[#student]
+      #if i < students.len() - 1 [
+        #v(0.5em)
+      ]
+    ]
+  ]
 )
 }
 
