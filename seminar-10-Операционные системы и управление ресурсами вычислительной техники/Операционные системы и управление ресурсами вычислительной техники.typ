@@ -1,13 +1,38 @@
-#import "../templates/sibfu-template.typ": university-doc
+#import "sibfu-template-referat.typ": university-doc, title-page, toc
 
-#show: university-doc.with(
-  title: "Операционные системы и управление ресурсами вычислительной техники",
-  topic-prefix: "Реферат",
-  authors: ("Мещерякова М.Т., Кабанова А.Г., Брикотнина Е.А., Михалева Р.Д."),
-  supervisor-title: "Преподаватель",
-  supervisor: "Нигматуллин И.Р.",
-  font-size: 14pt,
+#title-page(
+  institute: "Гуманитарный институт",
+  department: "Кафедра информационных технологий в креативных и культурных индустриях",
+
+  work-type: "РЕФЕРАТ",
+  work-topic: "Операционные системы и управление ресурсами
+вычислительной техники",
+  discipline: "Информационные системы и технологии",
+
+  teacher: "Нигматуллин И. Р.",
+
+  students: (
+    "Брикотнина Е. А.",
+    "Михалёва Р. Д.",
+    "Кабанова А. Г.",
+    "Мещерякова М. Т.",
+),
+  group: "ГФ26-01Б",
+  studentsbooks: (
+  "152645046",
+  "152647187",
+  "152646750",
+  "152646551",
 )
+)
+#show: university-doc.with(
+  title: "Название вашей работы",
+  author: "Фамилия И.О.",
+  department: "Кафедра ...",
+  year: "2026",
+)
+#toc()
+
 
 = Введение
 
